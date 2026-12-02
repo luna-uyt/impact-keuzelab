@@ -37,3 +37,7 @@ Beeldprompt: photorealistic wide editorial image of a fictional Dutch residentia
 ## Voor gebruik met gemeenten
 
 Laat Roelofs casus, uitgangspunten en gegevens controleren. Vervang voor een echt project de oefenfactoren door passende, controleerbare materiaal- en procesdata. Test de begrijpelijkheid en timing met proefdeelnemers.
+
+## Rustigere workshopopmaak
+
+Het straatbeeld komt uit de aangeleverde Roelofs-presentatie (dia 34), ter illustratie van de fictieve casus. De startpagina is ingericht als projectopdracht. De eerdere AI-visual wordt niet meer in de pagina gebruikt.
